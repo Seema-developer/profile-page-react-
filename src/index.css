@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+.custom-profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #3b82f6; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  
+}
+
+.custom-profile-img:hover {
+  transform: scale(1.1);
+}
+
+body {
+  background: linear-gradient(135deg, #d8d9d9, #b3d7ee);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Section Titles */
+h3 {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Skills Hover Animation */
+.skills span {
+  transition: transform 0.3s ease;
+}
+
+.skills span:hover {
+  transform: translateY(-3px);
+}
